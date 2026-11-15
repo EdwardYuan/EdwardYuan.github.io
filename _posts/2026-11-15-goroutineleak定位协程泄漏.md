@@ -71,7 +71,7 @@ func main() {
 ``` 
 goroutineleak profile: total 5
 5 @ 0x104298708 0x10422a760 0x10422a2d4 0x1044448e8 0x10429f744
-#	0x1044448e7	main.startSession.func1+0x87	/Users/edward/code/demos/game_leak_demo/main.go:12
+#	0x1044448e7	main.startSession.func1+0x87	/code/demos/game_leak_demo/main.go:12
 ```
 
 命令行可以先看泄漏集中在哪些函数，再查看这些函数的源码。 
