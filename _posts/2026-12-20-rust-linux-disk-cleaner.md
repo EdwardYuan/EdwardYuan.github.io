@@ -7,7 +7,7 @@ categories: linux
 
 Linux 用久了，磁盘空间总会慢慢被各种文件占满。空间不够时，先要弄清楚到底是什么占了地方；想清理时，又不太放心直接删文件。
 
-最近我借助 AI 写了一个基于 Rust 的 Linux 磁盘分析和清理工具：[DiskCleaner](https://github.com/EdwardYuan/DiskCleaner)。项目开源、免费，欢迎下载使用，也欢迎感兴趣的朋友一起参与。
+最近我借助 AI 写了一个基于 Rust 的 Linux 磁盘分析和清理工具：[DiskCleaner](https://edwardyuan.github.io/DiskCleaner/)。项目开源、免费，欢迎下载使用，也欢迎感兴趣的朋友一起参与。
 
 ## 它能做什么？
 
